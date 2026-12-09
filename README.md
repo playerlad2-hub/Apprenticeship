@@ -1,3 +1,5 @@
+> **9 December 2026 update:** This ZIP now includes the complete Saville practice centre and dedicated JLR preparation. Open `START_HERE.html`. The current instructions are in `README_INSTALL.md`; the historical project documentation follows below.
+
 # Career Hub — Cloud Accounts and Backups
 
 This release uses Firebase Authentication and Cloud Firestore instead of Supabase for account backups. It preserves the hourly free-first vacancy workflow, applicant tools, 78 original assessment practice modules, local storage, optional Support/donation link and GitHub Issues feedback. Guest mode and file export/import work without any account service.
